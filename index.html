@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Clothing Store Landing Page</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ea2a33",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211111",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2d2424",
+                        "text-main": "#181111",
+                        "text-light": "#886364",
+                        "text-dark-main": "#f4f0f0",
+                        "text-dark-light": "#d4c5c5",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"],
+                        "body": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Spline Sans', sans-serif;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark transition-colors duration-300">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <header
+            class="sticky top-0 z-50 w-full bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 transition-colors">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="size-8 text-primary">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd"
+                                    d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                                <path clip-rule="evenodd"
+                                    d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h1 class="text-xl font-bold tracking-tight text-text-main dark:text-text-dark-main">MODA</h1>
+                    </div>
+                    <nav class="hidden md:flex items-center gap-8">
+                        <a class="text-sm font-medium text-text-main dark:text-text-dark-main hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Shop</a>
+                        <a class="text-sm font-medium text-text-main dark:text-text-dark-main hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Collections</a>
+                        <a class="text-sm font-medium text-text-main dark:text-text-dark-main hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Sale</a>
+                        <a class="text-sm font-medium text-text-main dark:text-text-dark-main hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Contact</a>
+                    </nav>
+                    <div class="flex items-center gap-4">
+                        <button
+                            class="flex items-center justify-center p-2 text-text-main dark:text-text-dark-main hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">search</span>
+                        </button>
+                        <button
+                            class="flex items-center justify-center p-2 text-text-main dark:text-text-dark-main hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">dark_mode</span>
+                        </button>
+                        <button
+                            class="relative flex items-center justify-center p-2 text-text-main dark:text-text-dark-main hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+                            <span class="absolute top-1 right-1 h-2 w-2 rounded-full bg-primary"></span>
+                        </button>
+                        <button
+                            class="md:hidden flex items-center justify-center p-2 text-text-main dark:text-text-dark-main hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors">
+                            <span class="material-symbols-outlined text-[24px]">menu</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <section
+                class="relative w-full overflow-hidden bg-background-light dark:bg-background-dark py-12 md:py-20 lg:py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-2 items-center w-full">
+                    <div
+                        class="flex flex-col gap-6 items-start px-4 sm:px-6 lg:px-8 animate-fade-in-up md:px-12 lg:pr-0">
+                        <span
+                            class="inline-block rounded-full bg-primary/10 px-3 py-1 text-sm font-semibold text-primary">New
+                            Season Arrival</span>
+                        <h1
+                            class="text-5xl md:text-6xl lg:text-7xl font-black leading-tight tracking-tight text-text-main dark:text-text-dark-main">
+                            Redefine <br /> Your <span class="text-primary">Style</span>
+                        </h1>
+                        <p class="text-lg text-text-light dark:text-text-dark-light max-w-lg leading-relaxed">
+                            Shop the new season with our latest collection of modern streetwear and cozy essentials.
+                            Designed for those who dare to stand out.
+                        </p>
+                        <div class="flex gap-4 mt-2">
+                            <button
+                                class="h-12 px-8 rounded-lg bg-primary text-white font-bold text-base hover:bg-red-700 transition-all shadow-lg shadow-red-500/30">
+                                Shop Now
+                            </button>
+                            <button
+                                class="h-12 px-8 rounded-lg border border-gray-300 dark:border-gray-600 text-text-main dark:text-text-dark-main font-bold text-base hover:bg-gray-100 dark:hover:bg-gray-800 transition-all">
+                                View Lookbook
+                            </button>
+                        </div>
+                    </div>
+                    <div
+                        class="relative w-full aspect-[4/5] md:aspect-square lg:aspect-[4/3] rounded-none overflow-hidden lg:shadow-none mt-8 lg:mt-0">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent z-10"></div>
+                        <img alt="Fashion model walking in city street wearing coat"
+                            class="h-full w-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDavfeqiDrbsW5JcPrqY3fmPffAMkMtXmvChsfnW18TxefINSrEAjaA0PSJUbKTy9Qgs2ExHsKB19jJ1rP9-HP06T6gseMWIvKK_NkYDgnOjfhCWXwrgfPAoCXcU67c2r3RsEkrqvhYeV3pXS1liC8Cb8btg3_BV2GRusKnIHqgy2Z8by3L1CfWUKbpbZwip2g8822QlyOM3SR1FJ_Ukj4BpZ8Ji2rS7zhSHQgqYUztPlWUoE_BZe_4xt5FqlHwfP9NdxrF4fNuFXGF" />
+                    </div>
+                </div>
+            </section>
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-8 relative z-20 mb-16">
+                <div
+                    class="bg-surface-light dark:bg-surface-dark border border-red-100 dark:border-red-900/30 rounded-xl shadow-lg p-6 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-5">
+                        <span class="material-symbols-outlined text-[120px] text-primary">ac_unit</span>
+                    </div>
+                    <div class="flex items-center gap-4 z-10">
+                        <div class="p-3 bg-red-50 dark:bg-red-900/20 rounded-full text-primary">
+                            <span class="material-symbols-outlined text-[24px]">schedule</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-text-main dark:text-text-dark-main">Christmas Opening
+                                Hours</h3>
+                            <p class="text-text-light dark:text-text-dark-light">We are open late until Dec 24th! Check
+                                our special holiday schedule.</p>
+                        </div>
+                    </div>
+                    <a class="flex items-center gap-2 text-primary font-bold hover:underline z-10" href="#">
+                        View Hours <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+            <section class="py-12 bg-white dark:bg-[#1a1a1a]">
+                <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-8 flex justify-between items-end">
+                    <div>
+                        <h2 class="text-3xl font-bold text-text-main dark:text-text-dark-main">Trending Now</h2>
+                        <p class="text-text-light dark:text-text-dark-light mt-1">Curated looks for the modern wardrobe.
+                        </p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button
+                            class="p-2 rounded-full border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 text-text-main dark:text-text-dark-main transition-colors">
+                            <span class="material-symbols-outlined">arrow_back</span>
+                        </button>
+                        <button
+                            class="p-2 rounded-full border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 text-text-main dark:text-text-dark-main transition-colors">
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex overflow-x-auto hide-scrollbar snap-x snap-mandatory gap-6 px-4 md:px-8 pb-8">
+                    <div class="min-w-[280px] md:min-w-[340px] snap-center">
+                        <div
+                            class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
+                            <img alt="Fashion Image"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Woman in yellow sweater and skirt fashion pose"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm_vhMU_0WYWCoz0wnLJtvZypIeqtUzJZwYaxhct9nu12NMCfNTAHlBmJ-f3cQBS2_d2qN1O6Ftqw52ZWW4H0k2oRcB4ZfdnsqPUHJj6DJzsVv8huq5XSfJ4kJvkZ855K1Lm-p7SitCMoDD7AaOz8BRfF82yM834pPNcuO2O6Puj7LbfeFGkMGHXU_Y-XquqDjG4ZgIOIWEUWg8U-nR8-R8aY-xgleeRELsrAXtw1ZMvXe7L-KK4SesfL6PZVBSwpxQBZqKB0mP8Yf" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <span class="text-white font-bold text-lg">Winter Collection</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Winter Layers</h3>
+                            <p class="text-sm text-text-light dark:text-text-dark-light">$129.00</p>
+                        </div>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[340px] snap-center">
+                        <div
+                            class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
+                            <img alt="Fashion Image"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Man in urban streetwear outfit posing outdoors"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC83mq2ocJ6OX7Oa86QvuOm5YGkgu_mMkALrV65TUfWEfwMz5A6agITbS1Tl5yBhiGfDGplPX4jXenjiy_5OLP_TWWKg9ObgiJAk5iaFgDeLJLKVPpLrLeq8uN2uNHDVvXgdXX7E9zRRy3Jk0qf6xrgw1iRswQ908RfBVl0dihCewJfa6FHqqC0mhLo7AGtQNElNqZR7NUWfxu2wF6SftXa5f30sfpcAw4EEPHqxvUMurJCKZ8VGbnJm4crikuRiWIMCtK7ZPSQNn4Y" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <span class="text-white font-bold text-lg">Urban Streetwear</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Urban Essentials</h3>
+                            <p class="text-sm text-text-light dark:text-text-dark-light">$89.00</p>
+                        </div>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[340px] snap-center">
+                        <div
+                            class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
+                            <img alt="Fashion Image"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Woman wearing artistic modern clothing style"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzw7KdjlK8h9861tvcXvDqlglIZeriAG2fTUUd5BJUFbT3TZbGlRZE5Jz-nwKDCGErhN1WTtW-TeXSO1t3CmOiXi_imwcQM_kPKT6vgV4-QjE_ELqxMXcL-OXuzCbSWDQRsjPtNmmK524DBCTpZNzh8eawYQErpovlnfPZDKkg72MhgtbMcylI4px0e8qihtrGXk8KxF5oKrxOZffxWrJMpi594PnnWIjOx_WkcKXNFrVA_wBSpZkhM4eE93avWFkW2UHMfTSjQlpM" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <span class="text-white font-bold text-lg">Artistic Fits</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Artistic Vibes</h3>
+                            <p class="text-sm text-text-light dark:text-text-dark-light">$145.00</p>
+                        </div>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[340px] snap-center">
+                        <div
+                            class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800">
+                            <img alt="Fashion Image"
+                                class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Close up of fabric texture and knitting details"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWOY6qSalY0Z-JjCRpeyHts6MwuUl1t-2MMU69ftoEE_74bbOw9aRQJyKL9yS-UJO438xibvaKQAMCejPugYI3i5wZcEjOElUA5m7VKNKKgFIHfOMKXZ2laGDc-DFNU1FJHWarwN44nV1HpdXYhTeSlZtx_AiRvAL599XVGQDY5JyJu8kJcX7HM5L2lKLOTra3waCcanOeAQGxlOm2xRF19CMjB_EZOqOEx422rPu0HcdWhT3ea32vyBawmNW7k0BnPfN3IZ9226lP" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <span class="text-white font-bold text-lg">Knitwear</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Cozy Knits</h3>
+                            <p class="text-sm text-text-light dark:text-text-dark-light">$75.00</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 md:py-24 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col gap-12">
+                <div
+                    class="flex flex-col lg:flex-row items-stretch overflow-hidden rounded-2xl bg-surface-light dark:bg-surface-dark shadow-sm border border-gray-100 dark:border-gray-800">
+                    <div class="w-full lg:w-1/2 h-64 lg:h-auto bg-gray-200 relative">
+                        <img alt="Denim" class="absolute inset-0 w-full h-full object-cover"
+                            data-alt="Stack of folded blue denim jeans texture"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5hPcLhpiraxCYnn5FmFN5QQkBQ0NXPjRl8ktuwaOm11HHEYoj0igpGRRyMY4iZIm6R9Ep1YXOZPQj8rsRm4IIOAgvcRQFYoqtGyVOs2B-ZKS4HTkJWm9FaC5J_RSPRudJmVaYHAuOmsIO8v4pFo8YVYFjaUzYBhlQHOFE8DRjTQs9R3B9YrPjWP0X5cSpNj8NIQ80QlgHwoxmhm8VuzdiQ41s9k7vC7Mjy2WpLyXN4FhdsFYz-lpJdBjv5GSCyos9z36eKXrN9ab9" />
+                    </div>
+                    <div class="w-full lg:w-1/2 p-8 md:p-12 flex flex-col justify-center items-start gap-4">
+                        <span class="text-primary font-bold tracking-wider text-sm uppercase">Collection 01</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-text-main dark:text-text-dark-main">The Denim
+                            Edit</h2>
+                        <p class="text-text-light dark:text-text-dark-light text-lg">Premium jeans for every fit.
+                            Crafted for comfort and durability without compromising style.</p>
+                        <ul class="flex gap-4 mt-2 mb-4 text-text-main dark:text-text-dark-main font-medium">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-primary"></span>Slim Fit</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-primary"></span>Regular</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 rounded-full bg-primary"></span>Relaxed</li>
+                        </ul>
+                        <button
+                            class="flex items-center gap-2 text-text-main dark:text-text-dark-main font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                            Shop Denim <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col lg:flex-row-reverse items-stretch overflow-hidden rounded-2xl bg-surface-light dark:bg-surface-dark shadow-sm border border-gray-100 dark:border-gray-800">
+                    <div class="w-full lg:w-1/2 h-64 lg:h-auto bg-gray-200 relative">
+                        <img alt="Sleepwear" class="absolute inset-0 w-full h-full object-cover"
+                            data-alt="Woman in white comfortable sleepwear lying in bed"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq4zlVuYWe4C2ZAd8O2XhJJO59pXucFGr3ZCSP1Q0U2CDH2cIppRIdq400K7luKp_EgzWPUGcxgWy8Ed3bap9bbrBcjB7yyAEjPj3XNimLCPZ9HjtZkJuAgowISdRDwXzSgSLpuyiDiByLoqplc6yTaLQC9UEc2c3cChXdvAsBfwEcuqQYV2aDbcrZZTeTguPbNv83aDrEMblTlL4ABV4WRnmFjd47vTNVpDSKYRAfG3MYQmHDdnvXGM2b6mPwkeJLGikUnCvmGlWt" />
+                    </div>
+                    <div class="w-full lg:w-1/2 p-8 md:p-12 flex flex-col justify-center items-start gap-4">
+                        <span class="text-primary font-bold tracking-wider text-sm uppercase">Collection 02</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-text-main dark:text-text-dark-main">Sleepwear
+                            &amp; Cozy</h2>
+                        <p class="text-text-light dark:text-text-dark-light text-lg">Soft fabrics for the sweetest
+                            dreams. Discover our range of silk and cotton pajamas.</p>
+                        <button
+                            class="flex items-center gap-2 text-text-main dark:text-text-dark-main font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                            Shop Sleepwear <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col lg:flex-row items-stretch overflow-hidden rounded-2xl bg-surface-light dark:bg-surface-dark shadow-sm border border-gray-100 dark:border-gray-800">
+                    <div class="w-full lg:w-1/2 h-64 lg:h-auto bg-gray-200 relative">
+                        <img alt="Kids" class="absolute inset-0 w-full h-full object-cover"
+                            data-alt="Child playing with wooden toys in a bright room"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYXUvNme3DnyxErUpbM9_56gYuzyD26BhGjIa5fAKa5LB8tevXxmqn_WbuvJlGn86ctWJD3UNkDTUk0QUvRMcDOWGNVntYZtNP_H1hWx16LXEYNlolbnsAc5HYFgC_NSyUUBUSk_pgggw5ZmADxeuSfy5rAPBd3ecyYVTx-tbAW5erpKV6r8vhs5RtWyqRxogNG_LyxT68ZkAAtGSPXOSB7l5Pr5yHK3a9xgXrgc_NtBVtOnzfiCnPu0Bmh-Z5gXXcEvodBJfSGje1" />
+                    </div>
+                    <div class="w-full lg:w-1/2 p-8 md:p-12 flex flex-col justify-center items-start gap-4">
+                        <span class="text-primary font-bold tracking-wider text-sm uppercase">Collection 03</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-text-main dark:text-text-dark-main">Kids' Corner
+                        </h2>
+                        <p class="text-text-light dark:text-text-dark-light text-lg">Playful styles and fun toys for the
+                            little ones. Durable, comfortable, and cute.</p>
+                        <button
+                            class="flex items-center gap-2 text-text-main dark:text-text-dark-main font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                            Visit Kids Corner <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 bg-gray-50 dark:bg-[#1f1616]">
+                <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold text-text-main dark:text-text-dark-main">Shop by Category</h2>
+                        <p class="text-text-light dark:text-text-dark-light mt-2">Find exactly what you are looking for.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">fitness_center</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Sportswear</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">checkroom</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Casual</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">beach_access</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Beachwear</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">wb_sunny</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Summer</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">ac_unit</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Winter</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">favorite</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Intimates</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">countertops</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Kitchen</span>
+                        </a>
+                        <a class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white dark:bg-surface-dark shadow-sm hover:shadow-md transition-all hover:-translate-y-1 border border-transparent hover:border-red-100 dark:hover:border-red-900"
+                            href="#">
+                            <div
+                                class="p-3 bg-red-50 dark:bg-red-900/20 text-primary rounded-full group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-symbols-outlined text-[32px]">chair</span>
+                            </div>
+                            <span class="font-bold text-text-main dark:text-text-dark-main">Home</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="relative w-full h-[400px] flex items-center justify-center my-12">
+                <div class="absolute inset-0">
+                    <img alt="Kitchen Background" class="w-full h-full object-cover"
+                        data-alt="Dark moody kitchen background with vegetables"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSNK1oVY0MiiXv7iQ08uwdZsB1CK8Z50Mq_cSNsIdgMWddSs6ScDohA6SqMn6OjxyJds49JgLc4zcV6JbTv7iNgLt6a5oTZzyymvjrjMZ9bV56396F58jy8DBzrnsaW6HAFoZP4y4lFSZgyuE6BMrXKhvUFy_mxXbMyr0mYRthjLPu_Nst-cWV4iGoN14Xs4iYX48rsEfU7PJ9-LWiN6M_Q9GLBoFNkRh61tT5MpCplXFgdZZwP_7ZbpJZnL5jRwNzcs0D1Boxrql3" />
+                    <div class="absolute inset-0 bg-black/60"></div>
+                </div>
+                <div class="relative z-10 text-center max-w-2xl px-4">
+                    <span class="text-primary font-bold tracking-wider uppercase mb-2 block">Chef's Choice</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Premium Kitchen Aprons</h2>
+                    <p class="text-gray-200 text-lg mb-8">Professional grade materials for the home chef. Stylish,
+                        durable, and ready for any mess.</p>
+                    <button
+                        class="h-12 px-8 rounded-lg bg-white text-text-main font-bold text-base hover:bg-gray-100 transition-all">
+                        Shop Aprons
+                    </button>
+                </div>
+            </section>
+            <section class="py-16 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
+                    <div>
+                        <h2 class="text-3xl font-bold text-text-main dark:text-text-dark-main">Everyday Essentials Sale
+                        </h2>
+                        <p class="text-text-light dark:text-text-dark-light mt-1">Stock up on basics with limited time
+                            offers.</p>
+                    </div>
+                    <a class="text-primary font-bold hover:underline" href="#">View All Offers</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <div
+                        class="group relative bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+                        <div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded">
+                            -20%</div>
+                        <div class="aspect-square bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
+                            <img alt="Socks"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                data-alt="Pair of colorful patterned socks"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYQhwG5v190cgNsbgemVVhqBJFqKjV3rv7YktjJhAM2qwUpUq4LEHnMpRPDGdkEDgzf8s1maKAhI4ysu05d2mDea56kO4qnpJfTlOmV3y4DbJgBZFekuSxMWF3-wathePqRVwEliahuGferjtWy4LSPD7O2ScReJR0IqYOLnC7J5FBJ09MFR_vUViOf48QO24G5DsxCfP6x-ECN7ot4nzE06Uo16TSkpWJs5NBQ2JjNvSQYEJBUO6vKJMrjz7eZYZ4cUUCEmxm3iIJ" />
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Cotton Crew Socks</h3>
+                            <div class="flex gap-2 items-center mt-1">
+                                <span class="text-primary font-bold">$9.60</span>
+                                <span
+                                    class="text-text-light dark:text-text-dark-light text-sm line-through">$12.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="group relative bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+                        <div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded">
+                            -15%</div>
+                        <div class="aspect-square bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
+                            <img alt="Underwear"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                data-alt="Pack of white comfortable underwear"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsj9SY9N2vjvShAFGgJYc7vKL0nXCGcIRQ0jYcwfwKF0Klv-rikIjkQmxugK3lU6hToopdeim1iyUUhw7gRgoNiXYEzLJehDEkZvF8LZVlrqMNNXsi0yixLO9RUnljKPizL0KIqqM6ID5I4AM8Ydham6u4_KQUGRZRsmUihrM-7IMpK0_LzTEw3IjSRFG2Ps21bWEcr2FLcH4S2ifz9HJID1HiyrpLR_LH7dK5-UeColq8BGWtCZRpcQmYVhx_gpCRZBzvuGbeZeYD" />
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Premium Boxer Briefs</h3>
+                            <div class="flex gap-2 items-center mt-1">
+                                <span class="text-primary font-bold">$21.25</span>
+                                <span
+                                    class="text-text-light dark:text-text-dark-light text-sm line-through">$25.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="group relative bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+                        <div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded">
+                            -20%</div>
+                        <div class="aspect-square bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
+                            <img alt="Socks"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                data-alt="Pile of ankle socks in various colors"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxERWzdOahnlcUftJlUtbUHJU30EYlOC7Glg028dT_rDPmIRyrAmO-kHiXB2CfeTO7uxF-gD0mWxlHZ7qQgcp3w-uE4LG9M_MGOwPEVzjukEcczV4-FJV1yyZe6b5l7muBpGbRe5OmgL2uHvOYZJqZi0czg9SE1M3fCy_-YPWsIhE3TmgzNNOHfuN7zY8oRXXKQ1mXowsIYujplQrIgXYpe9w_e9UKHu70EoHqV5SGFWtPO3eE-u69GvD5ymzXCN8ZkJbDyIp_QvLd" />
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Ankle Socks 3-Pack</h3>
+                            <div class="flex gap-2 items-center mt-1">
+                                <span class="text-primary font-bold">$14.40</span>
+                                <span
+                                    class="text-text-light dark:text-text-dark-light text-sm line-through">$18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="group relative bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+                        <div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded">
+                            -30%</div>
+                        <div class="aspect-square bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
+                            <img alt="Loungewear"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                data-alt="Soft comfortable loungewear shorts"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdB7XAm8kwH4YaWA9QXEUS5rO5_yCxl16Vgoicwe-r_TwLGBG71ncyrF9nkq75BvJb9KOFhEOSW8Lbx0ZAORN9UfvxYgHD2tNVtIWvhi2VHP55iFTnlD2vLAgmKKW4HfD_DPMGFknzjCXlTUsTKbTBhH3Bsqb0vNxugydElyhbti_fNfxEiLyg_e5xaWf5QWl3D2g-o7cgwqGhN6SzLHK0fOlg71wCgSN6Kb6_sYWF9uXeFruecn7IaOv0LCvOQyIyPXJMUEH1QoZt" />
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-text-main dark:text-text-dark-main">Lounge Shorts</h3>
+                            <div class="flex gap-2 items-center mt-1">
+                                <span class="text-primary font-bold">$24.50</span>
+                                <span
+                                    class="text-text-light dark:text-text-dark-light text-sm line-through">$35.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-surface-light dark:bg-[#1a1a1a] border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-2">
+                            <div class="size-6 text-primary">
+                                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path clip-rule="evenodd"
+                                        d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z"
+                                        fill="currentColor" fill-rule="evenodd"></path>
+                                    <path clip-rule="evenodd"
+                                        d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z"
+                                        fill="currentColor" fill-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <span class="text-xl font-bold text-text-main dark:text-text-dark-main">MODA</span>
+                        </div>
+                        <p class="text-text-light dark:text-text-dark-light text-sm">
+                            Redefining style since 2023. We bring you the latest trends with quality you can trust.
+                        </p>
+                        <div class="flex gap-4">
+                            <a class="text-text-light dark:text-text-dark-light hover:text-primary transition-colors"
+                                href="#">
+                                <i class="fa-brands fa-instagram"></i>
+                                <span class="text-sm">IG</span>
+                            </a>
+                            <a class="text-text-light dark:text-text-dark-light hover:text-primary transition-colors"
+                                href="#">
+                                <span class="text-sm">FB</span>
+                            </a>
+                            <a class="text-text-light dark:text-text-dark-light hover:text-primary transition-colors"
+                                href="#">
+                                <span class="text-sm">TW</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-text-main dark:text-text-dark-main mb-4">Shop</h4>
+                        <ul class="flex flex-col gap-2 text-sm text-text-light dark:text-text-dark-light">
+                            <li><a class="hover:text-primary" href="#">New Arrivals</a></li>
+                            <li><a class="hover:text-primary" href="#">Best Sellers</a></li>
+                            <li><a class="hover:text-primary" href="#">Sale</a></li>
+                            <li><a class="hover:text-primary" href="#">Collections</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-text-main dark:text-text-dark-main mb-4">Help</h4>
+                        <ul class="flex flex-col gap-2 text-sm text-text-light dark:text-text-dark-light">
+                            <li><a class="hover:text-primary" href="#">Shipping &amp; Returns</a></li>
+                            <li><a class="hover:text-primary" href="#">FAQ</a></li>
+                            <li><a class="hover:text-primary" href="#">Contact Us</a></li>
+                            <li><a class="hover:text-primary" href="#">Size Guide</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-text-main dark:text-text-dark-main mb-4">Subscribe</h4>
+                        <p class="text-text-light dark:text-text-dark-light text-sm mb-4">Get 10% off your first order.
+                        </p>
+                        <div class="flex gap-2">
+                            <input
+                                class="w-full h-10 px-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-[#2d2424] text-sm text-text-main dark:text-text-dark-main focus:outline-none focus:border-primary"
+                                placeholder="Email address" type="email" />
+                            <button
+                                class="h-10 px-4 rounded-lg bg-primary text-white font-bold text-sm hover:bg-red-700 transition-colors">Join</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-sm text-text-light dark:text-text-dark-light">© 2024 Moda Store. All rights reserved.
+                    </p>
+                    <div class="flex gap-4">
+                        <img alt="Visa" data-alt="Visa Card Logo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4E8kuzYSOIuNifQ7MUQyJH4O51YM9hbXFgRb20ED9077Ii2gLJJZDXO3j2wEtR6QQkF_eqdbdzAw7GzC_ZHHybM7AlBsXbcrC6dzx2S7ghPK40j7rqlLFBQjV87qtHlaIgvjV3dKLYYw6pz4WOacPK-r-gHFHQInzYL3OPTi97jUbmZuhN6ezR0gIt2GFJC2EAGw81ajMyZBOOaCEEQCc4AlxO1O-GYojNcCbT6Zi6QjbY52iaCT-k3t8ER1Qy-V0Oyb0USS6sGp9" />
+                        <img alt="Mastercard" data-alt="Mastercard Logo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0A-E8zKApcmr-3EYLhvOu3Q3T-s-TjzUBkiRl7-Jbfe6TUbKXF-4V85yWREOGYd0a9mqb74wT6SzuxpUotL-mP4ru4P0DFCOiUKrOTNXWum6FP6AL0jmX6EfBCEs6rGaSP957cXBThFXyGVSsy6hUKAQsbeuH4WEiYI3c2u8fharov_vAlxlM0E_jKf5i2bf_mcSzH8F9qXMy8jngbY9sx4FK4CENphYuj1CdgFbdtrRLrmZcfgJIdJVGJopNnTiq7-2oZeGmiVIt" />
+                        <img alt="Amex" data-alt="Amex Logo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd8b42lI2I8buvZG_cflJh8shwZW88luYawPgteAYnALHKHUHj_52ZqacwUp61hMsoghL9I8qVI9a3KrOu7LltR2RMmkIRgE7oy1P5nVljLPbIESYcANeqIz7XB62ocB6uVb1dXnNqBtHBRpMhwsVoFLICVhDuUwEwrlmDUgyKPE8_sh_pL0b9mzYaJmkqWiDK3EoQB_0nfwo01P2FrZnp4LJoRsYc9NAByTulHrWlZpB0XT45jXw4_0Thx02IlY3Z4NjGBgZYt9Pz" />
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
